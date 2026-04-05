@@ -1,0 +1,3 @@
+Scene BadColor (300, 200)
+  Text Color (0, 0) at (20, 20) "bad color";
+End.

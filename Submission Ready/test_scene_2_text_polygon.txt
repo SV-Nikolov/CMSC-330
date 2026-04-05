@@ -1,0 +1,4 @@
+Scene TestTextPolygon (500, 400)
+  RegularPolygon Color (0, 180, 0) at (220, 180) Sides 8 Radius 90;
+  Text Color (20, 20, 20) at (150, 350) "Regular polygon + text";
+End.

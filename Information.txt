@@ -1,0 +1,7 @@
+Read the PDF Project 1.pdf
+Read the Grading Rubric
+Use the files in the skeleton to complete the assignment and follow all the instructions
+For any UML diagrams use mermaid to generate them.
+Don't do anything extra and abide by the instructions.
+
+Whenever you are done put all the files that need to be uploaded in a separate folder named "Submission Ready"

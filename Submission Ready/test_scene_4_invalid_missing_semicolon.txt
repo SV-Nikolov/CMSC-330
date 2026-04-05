@@ -1,0 +1,3 @@
+Scene InvalidMissingSemicolon (400, 300)
+  Rectangle Color (50, 120, 200) at (80, 80) Height 120 Width 160
+End.

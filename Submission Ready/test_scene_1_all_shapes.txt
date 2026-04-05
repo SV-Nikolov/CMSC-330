@@ -1,0 +1,8 @@
+Scene TestAllShapes (600, 500)
+  RightTriangle Color (255, 0, 0) at (40, 40) Height 120 Width 200;
+  Rectangle Color (0, 128, 255) at (80, 220) Height 140 Width 180;
+  Isosceles Color (255, 128, 0) at (280, 70) Height 120 Width 180;
+  Parallelogram Color (0, 0, 255) at (320, 220) (500, 320) Offset 40;
+  RegularPolygon Color (255, 0, 255) at (520, 120) Sides 6 Radius 60;
+  Text Color (0, 0, 0) at (340, 430) "All shapes test";
+End.

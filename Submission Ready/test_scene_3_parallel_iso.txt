@@ -1,0 +1,4 @@
+Scene TestParallelIso (500, 400)
+  Parallelogram Color (30, 60, 220) at (120, 90) (320, 220) Offset 35;
+  Isosceles Color (220, 80, 20) at (360, 90) Height 140 Width 160;
+End.

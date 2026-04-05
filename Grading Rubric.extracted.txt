@@ -1,0 +1,98 @@
+Project 1
+Course: CMSC 330 7380 Advanced Programming Languages (2262)
+Cri
+ter
+ia
+Meets Does Not Meet Criterion
+Score
+F
+u
+n
+c
+ti
+o
+n
+al
+it
+y
+/ 175
+T
+e
+st
+P
+la
+n
+/ 45
+175 points
+Parser parses all new image specifica-
+tions correctly (50)
+Text class correctly implemented (25)
+SolidPolygon class correctly imple-
+mented (25)
+IsoscelesTriangle class correctly imple-
+mented (25)
+Parallelogram class correctly imple-
+mented (25)
+RegularPolygon class correctly imple-
+mented (25)
+0 points
+Parser does not parse all new im-
+age specifications correctly (0)
+Text class not correctly imple-
+mented (0)
+SolidPolygon class not correctly
+implemented (0)
+IsoscelesTriangle class not orrectly
+implemented (0)
+Parallelogram class not correctly
+implemented (0)
+RegularPolygon class not correctly
+implemented (0)
+45 points
+Test cases include all 5 new images (30)
+Test cases include syntactically incor-
+rect scene files (15)
+0 points
+Test cases do not include all 5 new im-
+ages (0)
+Test cases do not include syntactically
+incorrect scene files (0)
+4/5/26, 9:34 PM Project 1 - CMSC 330 7380 Advanced Programming Languages (2262) - UMGC Learning Management System
+https://learn.umgc.edu/d2l/lms/dropbox/user/folder_submit_files.d2l?ou=1375518&isprv=0&db=1890430&cfql=1 1/2
+Total / 270
+Overall Score
+Cri
+ter
+ia
+Meets Does Not Meet Criterion
+Score
+D
+o
+c
+u
+m
+e
+n
+t
+a
+ti
+o
+n
+/ 5050 points
+Discussion of approach included (20)
+Lessons learned included (20)
+Comment blocks with student name,
+project, date and code description in-
+cluded in each file (10)
+0 points
+Discussion of approach not included (0)
+Lessons learned not included (0)
+Comment blocks with student name,
+project, date and code description not
+included in each file (0)
+Meets
+200 points minimum
+Doe Not Meet
+0 points minimum
+4/5/26, 9:34 PM Project 1 - CMSC 330 7380 Advanced Programming Languages (2262) - UMGC Learning Management System
+https://learn.umgc.edu/d2l/lms/dropbox/user/folder_submit_files.d2l?ou=1375518&isprv=0&db=1890430&cfql=1 2/2

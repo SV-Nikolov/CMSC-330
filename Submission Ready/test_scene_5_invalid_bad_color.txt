@@ -1,0 +1,3 @@
+Scene InvalidBadColor (400, 300)
+  Text Color (0, 0) at (100, 120) "Bad color arity";
+End.
